@@ -58,7 +58,7 @@ Flickable {
         horizontalAlignment: TextEdit.AlignRight
         wrapMode: TextEdit.NoWrap
         textFormat: TextEdit.PlainText
-        color: scroll.tint; selectionColor: Tokens.fill; selectedTextColor: Tokens.onFill
+        color: scroll.tint; selectionColor: Tokens.fill; selectedTextColor: Tokens.fillText
         font { pixelSize: Tokens.fontLarge; weight: Tokens.weightText; features: ({ "tnum": 1 }) }
         selectByMouse: true; activeFocusOnTab: true; focus: true
         inputMethodHints: Qt.ImhPreferNumbers

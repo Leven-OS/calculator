@@ -12,7 +12,7 @@ PushButton {
     property string character
     property bool digit: false
     property bool word: false
-    readonly property color tint: main ? Tokens.onFill : Tokens.text
+    readonly property color tint: main ? Tokens.fillText : Tokens.text
     hintLabel: textLabel
     corner: Tokens.radiusM
     backdrop: digit ? Tokens.button : Tokens.card
