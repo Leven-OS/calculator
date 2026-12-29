@@ -2,6 +2,8 @@
 
 Calculator with history and unit conversion. Part of [Leven OS](https://github.com/Leven-OS).
 
+![Calculator](docs/screenshot.png)
+
 ## What it does
 - Basic and scientific functions
 - Unit conversion
