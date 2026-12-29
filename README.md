@@ -18,6 +18,19 @@ Translations are in `translations/` folders; texts in code are English.
 ## Depends on
 [design](https://github.com/Leven-OS/design) (elements and colours), [platform](https://github.com/Leven-OS/platform) (`math`).
 
+## Install
+Ubuntu 26.04. Download `leven-calculator` from [Releases](https://github.com/Leven-OS/calculator/releases) and `leven-design` from [design](https://github.com/Leven-OS/design/releases), then:
+
+```bash
+sudo apt install ./leven-design_*.deb ./leven-calculator_*.deb
+```
+
+Flatpak: yes: it needs no files and no system access.
+
+```bash
+flatpak install ./leven-calculator.flatpak
+```
+
 ## Build and test
 Ubuntu 26.04 with Qt 6 and KF6.
 
